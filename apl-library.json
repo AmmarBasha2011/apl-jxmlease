@@ -1,0 +1,20 @@
+{
+  "name": "jxmlease",
+  "package": "jxmlease",
+  "version": "1.0.0",
+  "title": "مكتبة jxmlease — مكتبة jxmlease للغة APL للغة APL",
+  "description": "مكتبة jxmlease للغة APL. كلمات عربية للغة APL تلف حزمة jxmlease.",
+  "entry": "jxmlease_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jxmlease"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jxmlease"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jxmlease"
+}
