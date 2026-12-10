@@ -3,7 +3,7 @@
  "package": "jxmlease",
  "version": "1.0.0",
  "title": "مكتبة jxmlease للغة APL",
- "description": "مكتبة jxmlease للغة APL. كلمات عربية للغة APL تلف حزمة jxmlease.",
+ "description": "تحويل XML إلى بنى بايثون والعكس بأسماء عربية: عُقد القواميس وطباعتها.",
  "entry": "jxmlease_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
